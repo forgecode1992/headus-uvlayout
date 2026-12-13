@@ -123,3 +123,4 @@ Use the Overlap check in the UV view to highlight clashing faces, then relax or 
 Headus Uvlayout is a product of Headus, and all trademarks belong to their respective owners. Feature names, panel labels, and file format support reflect the Windows build and may change between releases.
 
 <!-- m:cfe5f16528 -->
+
